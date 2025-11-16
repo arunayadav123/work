@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>LOGIN</title>
+         <link rel="icon" href="./images/fav_icon.png">
+        <link rel="stylesheet" href="./css/bootstrap.css">
+        <link rel="stylesheet" href="./css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+
+    <body>
+        <div class="container-fluid">
+        <!-- headline start  -->
+        <div class="row bg-warning pt-2">
+            <div class="col-sm-3 pt-2"> <i class="fa-solid fa-phone"></i> Call Us : +91 4562525487</div>
+            <div class="col-sm-3 pt-2"> <i class="fa-solid fa-envelope"></i> Email Us : ammu@gmail.com</div>
+            <div class="col-sm-6 text-end pt-2">
+                <!-- social media icon -->
+                <ul class="social">
+                    <li><i class="fa-brands fa-square-facebook"></i></li>
+                    <li><i class="fa-brands fa-instagram"></i></li>
+                    <li><i class="fa-brands fa-twitter"></i></li>
+                    <li><i class="fa-brands fa-google"></i></li>
+                </ul>
+                <!-- social media icon end -->
+            </div>
+        </div>
+        <!-- headline end  -->
+            <!-- Navbar Start -->
+        <div class="row">
+            <div class="col-sm-12">
+                <nav class="navbar navbar-expand-lg bg-light">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="#"><img src="./images/1.png " alt="" height="50px"></a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="#product" href="product.html">Product</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="#singnup" href="singnup.html">Registration</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="#login" href="login.html">Login</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="#contactus" href="contactus.html">Contact Us</a>
+                                </li>
+                            </ul>
+                            <form class="d-flex" role="search">
+                                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                                <button class="btn btn-outline-success" type="submit">Search</button>
+                            </form>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+            <!-- Navbar End -->
+
+<!-- login start -->
+
+            <div class="row my-5" style="background-image: url(./images/banners/6.png);">
+                <div class="col-sm-6 mx-auto ">
+                    <div class="card shadow-lg border-0 rounded-4 bg-warning">
+                        <div class="card-body p-4">
+                            <div class="row mt-5">
+                                <div class="col-sm-6 mx-auto">
+                                    <h1 class="heading">Login Form</h1>
+                                </div>
+                            </div>
+                            <div class="alert alert-danger d-none" id="alertBox" role="alert">
+                                ⚠ Please enter details before submitting!
+                            </div>
+                            <form id="loginForm" novalidate>
+                                <div class="mb-3">
+                                    <label for="username" class="form-label">Username</label>
+                                    <input type="text" class="form-control" id="username" placeholder="Enter username"
+                                        required>
+                                    <div class="invalid-feedback">Please enter your username.</div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="password" class="form-label">Password</label>
+                                    <input type="password" class="form-control" id="password"
+                                        placeholder="Enter password" required>
+                                    <div class="invalid-feedback">Please enter your password.</div>
+                                </div>
+                                <button type="submit" class="btn btn-warning w-100 py-2">Login</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+<!-- login end -->
+
+            <!-- Footer Start -->
+            <div class="row bg-dark pt-5 footer mt-5">
+                <div class="col-sm-12 text-center text-light">
+                    <img src="./images/2a.png" alt="">
+                    <h4>About Us </h4>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Exercitationem autem nihil repellendus
+                        dicta? Ratione mollitia vero porro veniam praesentium,<br> unde deleniti libero rem hic esse
+                        molestiae saepe debitis a, rerum nesciunt soluta iure, provident doloremque maxime dolorem!<br>
+                        Cumque iure maxime ab vel, harum, laborum nobis repellendus eligendi facilis corporis.</p>
+                    <p>&copy; copyright 2025 all rigth reserved, designed and developed by <i
+                            class="text-warning">Softpro India Computer Technologies (p) ltd.</i></p>
+                </div>
+            </div>
+            <!-- Footer End -->
+
+        </div>
+
+        <script src="./js/bootstrap.bundle.js"></script>
+            
+    </body>
+
+</html>
